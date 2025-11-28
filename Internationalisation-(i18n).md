@@ -30,7 +30,9 @@ Our setup mostly follows the opinionated approach of Docusaurus to i18n in that 
 There are however a couple of caveats.
 
 Rather than a single Vercel deployment we have a Vercel deployment per translation.
-When you open a pull request, you will notice that translation builds will be skipped.
+When you open a pull request, you will notice that translation builds will be skipped:
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/43a93020-a092-4f27-99d6-32c4ba9f502f" />
 
 This is because on the Vercel translation deployments we an ignored build step condition:
 
