@@ -18,7 +18,7 @@ Whilst we try our best to provide high quality translations by actively maintain
 
 ## Frequently Asked Questions
 
-### How do I request a new language
+### How do I request a new language?
 
 We are open to taking requests for new languages if there is sufficient interest.
 Search the repository issues to see if there is currently a request for the language you want added.
