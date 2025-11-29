@@ -20,7 +20,7 @@ Whilst we try our best to provide high quality translations by actively maintain
 
 ### How do I request a new language?
 
-We are open to taking requests for new languages if there is sufficient interest.
+We are open to taking requests for new languages, and will add new languages if there is sufficient interest.
 Search the repository issues to see if there is currently a request for the language you want added.
 If there is, add a thumbs up to the issue, or else create a new issue with the request.
 
